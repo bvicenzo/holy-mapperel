@@ -1,3 +1,10 @@
+> **About this fork.** This is a fork of [pinobatch/holy-mapperel](https://github.com/pinobatch/holy-mapperel) by
+> Damian Yerrick. Its only change is the `release-0.02/` folder: the contents of the upstream release asset
+> [`holy-mapperel-bin-0.02.7z`](https://github.com/pinobatch/holy-mapperel/releases/download/v0.02/holy-mapperel-bin-0.02.7z)
+> (SHA-256 `70f85671e21f293599baebb662faeb06a4c04e9c9ceb283d96d4197f09e4ce7a`), extracted unmodified, so that a test
+> suite can fetch single ROMs by their raw URL. The program, the ROMs and this repository stay under the zlib License
+> of the original (see `LICENSE`); all credit goes to the author.
+
 Holy Mapperel
 =============
 An NES cartridge PCB manufacturing test by Damian Yerrick
